@@ -1,0 +1,103 @@
+{
+  "moves": [
+    {
+      "before": 20,
+      "after": 20,
+      "expected": 100
+    },
+    {
+      "before": 20,
+      "after": -30,
+      "expected": 68.486107
+    },
+    {
+      "before": 30,
+      "after": -70,
+      "expected": 40.237786
+    },
+    {
+      "before": 0,
+      "after": -300,
+      "expected": 2.578257
+    },
+    {
+      "before": 800,
+      "after": 500,
+      "expected": 19.550178
+    },
+    {
+      "before": -400,
+      "after": -900,
+      "expected": 0.573959
+    },
+    {
+      "before": 9997,
+      "after": 300,
+      "expected": 1.866364
+    },
+    {
+      "before": 50,
+      "after": 60,
+      "expected": 100
+    }
+  ],
+  "games": [
+    {
+      "name": "clean game",
+      "evals": [
+        20,
+        25,
+        20,
+        30,
+        25,
+        28,
+        30,
+        35,
+        30,
+        32,
+        28
+      ],
+      "bookPlies": 4,
+      "expectedWhite": 100,
+      "expectedBlack": 99.871586
+    },
+    {
+      "name": "one blunder",
+      "evals": [
+        20,
+        25,
+        20,
+        30,
+        25,
+        -280,
+        -260,
+        -270,
+        -250,
+        -300,
+        -310
+      ],
+      "bookPlies": 2,
+      "expectedWhite": 60.537402,
+      "expectedBlack": 96.02698
+    },
+    {
+      "name": "decided endgame",
+      "evals": [
+        600,
+        620,
+        900,
+        950,
+        700,
+        720,
+        1100,
+        1150,
+        800,
+        820,
+        1500
+      ],
+      "bookPlies": 0,
+      "expectedWhite": 100,
+      "expectedBlack": 30.761139
+    }
+  ]
+}

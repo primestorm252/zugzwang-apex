@@ -1,0 +1,15 @@
+{
+  "name": "zugzwang-apex",
+  "version": "1.0.0",
+  "description": "APEX – Analysis of Precision & Execution. An open, data-calibrated accuracy score for chess games, by Zugzwang.",
+  "type": "module",
+  "main": "src/apex.js",
+  "exports": "./src/apex.js",
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": { "test": "node test/test.mjs" },
+  "keywords": ["chess", "accuracy", "stockfish", "analysis", "centipawn"],
+  "homepage": "https://4zugzwang.com",
+  "repository": { "type": "git", "url": "https://github.com/primestorm252/zugzwang-apex.git" },
+  "author": "Zugzwang (https://4zugzwang.com)",
+  "license": "MIT"
+}
