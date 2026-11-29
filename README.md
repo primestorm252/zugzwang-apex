@@ -105,7 +105,7 @@ APEX is free to use, also commercially, under the MIT License. Please keep the c
 
 > Accuracy: APEX by Zugzwang (4zugzwang.com)
 
-The basic idea of scoring each move and combining the scores follows established approaches such as Lichess's accuracy metric; the formula, the damping of decided positions and all parameters are our own and were fitted to data. APEX is not affiliated with any chess platform.
+While the core concept of rating individual moves and aggregating them builds on known methods like Lichess's accuracy metric, our specific formula, weighting of already decided positions, and fitted parameters are entirely original. APEX operates independently and has no affiliation with any chess platform.
 
 ## Roadmap
 
