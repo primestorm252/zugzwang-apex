@@ -5,8 +5,8 @@ abstract: "An open, data-calibrated accuracy score for chess games."
 authors:
   - name: "Zugzwang"
     website: "https://4zugzwang.com"
-version: 1.0.0
-date-released: 2026-11-28
+version: 1.1.0
+date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/primestorm252/zugzwang-apex"
 keywords: [chess, accuracy, stockfish, analysis]

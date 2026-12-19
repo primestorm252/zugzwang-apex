@@ -16,8 +16,9 @@ def test_moves():
 
 def test_games():
     for g in V["games"]:
-        assert abs(game_accuracy(g["evals"], "w", g["bookPlies"]) - g["expectedWhite"]) < 1e-6
-        assert abs(game_accuracy(g["evals"], "b", g["bookPlies"]) - g["expectedBlack"]) < 1e-6
+        d = g.get("difficulty")
+        assert abs(game_accuracy(g["evals"], "w", g["bookPlies"], dif=d) - g["expectedWhite"]) < 1e-6
+        assert abs(game_accuracy(g["evals"], "b", g["bookPlies"], dif=d) - g["expectedBlack"]) < 1e-6
 
 
 def test_edge_cases():

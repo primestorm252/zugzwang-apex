@@ -1,6 +1,6 @@
 {
   "name": "zugzwang-apex",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "APEX – Analysis of Precision & Execution. An open, data-calibrated accuracy score for chess games, by Zugzwang.",
   "type": "module",
   "main": "src/apex.js",

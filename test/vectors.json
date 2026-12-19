@@ -8,32 +8,32 @@
     {
       "before": 20,
       "after": -30,
-      "expected": 68.486107
+      "expected": 66.424682
     },
     {
       "before": 30,
       "after": -70,
-      "expected": 40.237786
+      "expected": 34.398635
     },
     {
       "before": 0,
       "after": -300,
-      "expected": 2.578257
+      "expected": 1.135251
     },
     {
       "before": 800,
       "after": 500,
-      "expected": 19.550178
+      "expected": 22.536206
     },
     {
       "before": -400,
       "after": -900,
-      "expected": 0.573959
+      "expected": 4.423631
     },
     {
       "before": 9997,
       "after": 300,
-      "expected": 1.866364
+      "expected": 0.148361
     },
     {
       "before": 50,
@@ -59,7 +59,7 @@
       ],
       "bookPlies": 4,
       "expectedWhite": 100,
-      "expectedBlack": 99.871586
+      "expectedBlack": 99.906441
     },
     {
       "name": "one blunder",
@@ -77,8 +77,8 @@
         -310
       ],
       "bookPlies": 2,
-      "expectedWhite": 60.537402,
-      "expectedBlack": 96.02698
+      "expectedWhite": 59.666887,
+      "expectedBlack": 96.448434
     },
     {
       "name": "decided endgame",
@@ -97,7 +97,27 @@
       ],
       "bookPlies": 0,
       "expectedWhite": 100,
-      "expectedBlack": 30.761139
+      "expectedBlack": 61.866336
+    },
+    {
+      "name": "one blunder, an only good move found",
+      "evals": [
+        20,
+        25,
+        20,
+        30,
+        25,
+        -280,
+        -260,
+        -270,
+        -250,
+        -300,
+        -310
+      ],
+      "bookPlies": 0,
+      "difficulty": "..f...x...",
+      "expectedWhite": 53.404499,
+      "expectedBlack": 96.448434
     }
   ]
 }
